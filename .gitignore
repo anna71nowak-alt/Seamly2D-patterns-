@@ -171,3 +171,4 @@ target_wrapper.sh
 # Allow xerces lib
 !xerces-c_3D.lib
 !xerces-c_3_2.dll
+Seamly2D.pro.user_old
